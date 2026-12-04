@@ -1,6 +1,6 @@
 # Mortality Reporting Import API
 
-A .NET 9 API for importing mortality reporting data in CSV or XLSX format and submitting it to a FHIR endpoint.
+A .NET 10 API for importing mortality reporting data in CSV or XLSX format and submitting it to a FHIR endpoint.
 
 The response contract was modeled after the Java reference implementation at
 `https://github.com/MortalityReporting/raven-import-and-submit-api`; Java source
@@ -134,7 +134,7 @@ dotnet test tests/MortalityReporting.ImportApi.Tests
 
 ## Implementation Notes
 
-- This is a .NET 9 implementation
+- This is a .NET 10 implementation
 - No Java source code is included in this repository
 - The API maintains compatibility with the Java reference implementation's response format
 - Multipart file uploads require the field name `file`
